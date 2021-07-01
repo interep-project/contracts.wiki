@@ -1,4 +1,3 @@
-# How To Use InterRep
 
 ## Getting an InterRep Twitter Badge
 
