@@ -5,7 +5,7 @@
 
 2. Authenticate yourself with Twitter. Under the 'Twitter Account' section click on 'Sign in' and follow the instructions. You might be prompted to sign in with Twitter if you're not signed in on your browser already.
 
-3. Once logged in, the reputation of your Twitter account will be displayed. To understand how reputation is computed please see the [Twitter reputation criteria](Twitter_Reputation_Criteria.md).
+3. Once logged in, the reputation of your Twitter account will be displayed. To understand how reputation is computed please see the [Twitter reputation criteria](https://github.com/ra-phael/interRep-contracts/wiki/Twitter-Reputation-Criteria).
 
 4. If your reputation is 'CONFIRMED', you can proceed and click on the 'LINK ACCOUNTS' button.
 
