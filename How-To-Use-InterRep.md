@@ -1,7 +1,7 @@
 
 ## Getting an InterRep Twitter Badge
 
-1. Connect an Ethereum account through the Metamask browser extension. This is the account that will receive a badge. If you don't have Metamask installed, you can download it here: https://metamask.io/download.html
+1. Go to [https://interrep.link/](https://interrep.link/) and Connect an Ethereum account through the Metamask browser extension. This is the account that will receive a badge. If you don't have Metamask installed, you can download it here: https://metamask.io/download.html
 
 2. Authenticate yourself with Twitter. Under the 'Twitter Account' section click on 'Sign in' and follow the instructions. You might be prompted to sign in with Twitter if you're not signed in on your browser already.
 
